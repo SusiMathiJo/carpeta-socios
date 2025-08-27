@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Socios</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Módulo Socios</h1>
+        <nav>
+            <ul>
+                <li>Archivos
+                    <ul>
+                        <li id="menuNacionalidad">Nacionalidades</li>
+                        <li id="menuLocalidades">Localidades</li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="formularioNacionalidades">
+        <h2>Nacionalidades</h2>
+        <form id="formNacionalidad">
+            <input id="nombrePais" placeholder="Nombre País" required>
+            <input id="nombreNacionalidad" placeholder="Nacionalidad" required>
+            <div class="botones">
+                <button type="button" id="btnAgregar">Agregar</button>
+                <button type="button" id="btnModificar">Modificar</button>
+                <button type="submit" id="btnGrabar">Grabar</button>
+                <button type="button" id="btnCancelar">Cancelar</button>
+                <button type="button" id="btnConsultar">Consultar</button>
+                <button type="button" id="btnSalir">Salir</button>
+            </div>
+        </form>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nombre País</th>
+                    <th>Nacionalidad</th>
+                    <th>Usuario</th>
+                    <th>WS</th>
+                    <th>Tiempo</th>
+                </tr>
+            </thead>
+            <tbody id="tablaNacionalidades"></tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Módulo Socios</title> -->
+  <!-- Ant Design CSS -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/antd/dist/antd.min.css" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#f6f8fa; }
+    header { background:#0f172a; padding:15px; color:white; font-size:22px; font-weight:bold; text-align:center; }
+    main { padding:20px; }
+    iframe { width:100%; height:600px; margin-top:20px; border:1px solid #ccc; border-radius:6px; }
+    .menu-container { margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <header>Módulo Socios</header>
+
+  <main>
+    <div class="menu-container"> -->
+      <!-- Botón principal -->
+      <!-- <div class="ant-dropdown-trigger ant-btn ant-btn-primary" onclick="toggleMenu()">Archivos ▼</div> -->
+      <!-- Submenú manual -->
+      <!-- <div id="submenu" style="display:none; background:#fff; border:1px solid #ddd; border-radius:6px; margin-top:5px; padding:10px; width:200px;">
+        <div class="ant-btn ant-btn-link" onclick="abrirFormulario('nacionalidades.html')">Nacionalidades</div><br>
+        <div class="ant-btn ant-btn-link" onclick="abrirFormulario('localidades.html')">Localidades</div>
+      </div>
+    </div> -->
+
+    <!-- Aquí se cargan los formularios -->
+    <!-- <iframe id="iframeForm" src=""></iframe>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const submenu = document.getElementById("submenu");
+      submenu.style.display = submenu.style.display === "none" ? "block" : "none";
+    }
+
+    function abrirFormulario(url) {
+      document.getElementById("iframeForm").src = url;
+      toggleMenu(); // cierra el menú al elegir
+    }
+  </script>
+</body>
+</html> -->
